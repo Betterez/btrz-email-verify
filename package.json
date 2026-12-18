@@ -1,6 +1,6 @@
 {
   "name": "btrz-email-verify",
-  "version": "2.3.1",
+  "version": "2.3.2",
   "description": "Verify emails using Quick Email Verifier and save into a blacklist in a mongodb database.",
   "main": "index.js",
   "scripts": {
