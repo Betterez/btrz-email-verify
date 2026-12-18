@@ -1,6 +1,6 @@
 {
   "name": "btrz-email-verify",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Verify emails using Quick Email Verifier and save into a blacklist in a mongodb database.",
   "main": "index.js",
   "scripts": {
@@ -11,6 +11,10 @@
     "preversion": "npm test",
     "postversion": "git push origin master && git push --tags",
     "prepare": "git config core.hooksPath .githooks"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Betterez/btrz-email-verify.git"
   },
   "author": "",
   "license": "MIT",
